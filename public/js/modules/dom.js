@@ -5,6 +5,7 @@ export function updateTexts(data) {
     document.getElementById("nav-plans").textContent = data.nav.plans;
     document.getElementById("nav-contact").textContent = data.nav.contact;
     document.getElementById("nav-login").textContent = data.nav.login;
+    document.getElementById("nav-demo").textContent = data.nav.demo;
     document.getElementById("nav-signup").textContent = data.nav.signup;
 
     // Navbar (mobile)
@@ -13,6 +14,7 @@ export function updateTexts(data) {
     document.getElementById("nav-plans-mobile").textContent = data.nav.plans;
     document.getElementById("nav-contact-mobile").textContent = data.nav.contact;
     document.getElementById("nav-login-mobile").textContent = data.nav.login;
+    document.getElementById("nav-demo-mobile").textContent = data.nav.demo;
     document.getElementById("nav-signup-mobile").textContent = data.nav.signup;
 
     // Hero
@@ -20,6 +22,7 @@ export function updateTexts(data) {
     document.getElementById("hero-title").innerHTML = data.hero.title; // usa innerHTML para <span>
     document.getElementById("hero-description").textContent = data.hero.description;
     document.getElementById("cta-btn").textContent = data.hero.cta;
+    document.getElementById("demo-cta-btn").textContent = data.hero.demoCta;
 
     //About the Product
     document.getElementById("about-product-subtitle").textContent = data["about-the-product"].subtitle;
