@@ -3,7 +3,8 @@
     "title": "Simplify and grow your <span>education business</span>",
     "subtitle": "SMARTER ACADEMY MANAGEMENT",
     "description": "Automate enrollments, schedules, payments, and student tracking with an all-in-one platform designed for your academy.",
-    "cta": "Get started"
+    "cta": "Get started",
+    "demoCta": "View demo"
   },
   "nav": {
     "about": "About",
@@ -11,6 +12,7 @@
     "plans": "Plans",
     "contact": "Contact",
     "login": "Log in",
+    "demo": "View demo",
     "signup": "Sign up"
   },
   "about-the-product": {

@@ -3,7 +3,8 @@
     "title": "Simplifica y haz crecer tu <span>negocio educativo</span>",
     "subtitle": "GESTIÓN ACADÉMICA INTELIGENTE",
     "description": "Automatiza matrículas, horarios, pagos y el seguimiento de estudiantes con una plataforma todo en uno diseñada para tu academia.",
-    "cta": "Comenzar ahora"
+    "cta": "Comenzar ahora",
+    "demoCta": "Ver demo"
   },
   "nav": {
     "about": "Nosotros",
@@ -11,6 +12,7 @@
     "plans": "Planes",
     "contact": "Contacto",
     "login": "Iniciar sesión",
+    "demo": "Ver demo",
     "signup": "Registrarse"
   },
   "about-the-product": {
